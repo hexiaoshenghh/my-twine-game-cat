@@ -48,7 +48,7 @@
 
 [[【继续】|神庙使者]]]</tw-passagedata><tw-passagedata pid="3" name="神庙使者" tags="" position="625,500" size="100,100">&lt;img src=&quot;img/3.png&quot; width=&quot;500px&quot;&gt;
 接下来的几天我会带你用另一种视角重新认识你自己，从而开发你身为猫人的能力。
-说罢，你感觉自己的飞了起来，视角越来越高。但仔细一看，发现原来的自己还在原地站着。
+说罢，你感觉自己飞了起来，视角越来越高。但仔细一看，发现原来的自己还在原地站着。
 守庙人见你满脸疑惑便解释到：
 “我将你的一部分意识抽离出来了，你将和我一同从旁观者的视角来观察你接下来几天的生活。”
 
@@ -323,7 +323,7 @@
 
 [[【就近找个空座坐下】|主动]]</tw-passagedata><tw-passagedata pid="19" name="熟人" tags="" position="475,1750" size="100,100">7名访客讨论着猫人能力开发的理解、在生活中哪些场景下变猫能够带来何种好处，以及变猫能力会带来哪些风险甚至是伤害。
 
-在交谈中，访客们之间时而表示认同与一致，时而也爆发一些冲突，甚至有人说道像你这样新晋的猫人是最容易出现危险并危害其他猫人状态的。
+在交谈中，访客们之间时而表示认同与一致，时而也爆发一些冲突，甚至有人说道像你这样新晋的猫人是最容易出现危险并危害其他猫人的。
  &lt;img src=&quot;img/10.png&quot; width=&quot;500px&quot;&gt;
  
 在这场茶会上，你的表现是
@@ -344,7 +344,7 @@
 (set:$maine=$maine+1)
 </tw-passagedata><tw-passagedata pid="20" name="孤僻" tags="" position="625,1750" size="100,100">7名访客讨论着猫人能力开发的理解、在生活中哪些场景下变猫能够带来何种好处，以及变猫能力会带来哪些风险甚至是伤害。
 
-在交谈中，访客们之间时而表示认同与一致，时而也爆发一些冲突，甚至有人说道像你这样新晋的猫人是最容易出现危险并危害其他猫人状态的。
+在交谈中，访客们之间时而表示认同与一致，时而也爆发一些冲突，甚至有人说道像你这样新晋的猫人是最容易出现危险并危害其他猫人的。
  &lt;img src=&quot;img/10.png&quot; width=&quot;500px&quot;&gt;
  
 在这场茶会上，你的表现是
@@ -362,7 +362,7 @@
 (set:$chinese=$chinese+1)
 (set:$persian=$persian+1)</tw-passagedata><tw-passagedata pid="21" name="主动" tags="" position="775,1750" size="100,100">7名访客讨论着猫人能力开发的理解、在生活中哪些场景下变猫能够带来何种好处，以及变猫能力会带来哪些风险甚至是伤害。
 
-在交谈中，访客们之间时而表示认同与一致，时而也爆发一些冲突，甚至有人说道像你这样新晋的猫人是最容易出现危险并危害其他猫人状态的。
+在交谈中，访客们之间时而表示认同与一致，时而也爆发一些冲突，甚至有人说道像你这样新晋的猫人是最容易出现危险并危害其他猫人的。
  &lt;img src=&quot;img/10.png&quot; width=&quot;500px&quot;&gt;
  
 在这场茶会上，你的表现是
@@ -829,17 +829,227 @@
 [【继续】]&lt;continue|
 (click-replace:?continue)[(set: _max to (max:$BFbritish,$BFamerican,$BFragdoll,$BFsiamese,$BForange,$BFgarfield,$BFmaine,$BFsphinx,$BFchinese,$BFpersian,$BFbangal))
 (if: $BFbritish is _max)[英国短毛猫
-&lt;img src=&quot;img/british.png&quot; width=&quot;500px&quot;&gt;](else-if: $BFamerican is _max)[美国短毛猫
-&lt;img src=&quot;img/american.png&quot; width=&quot;500px&quot;&gt;](else-if: $BFragdoll is _max)[布偶猫
-&lt;img src=&quot;img/ragdoll.png&quot; width=&quot;500px&quot;&gt;](else-if: $BFsiamese is _max)[暹罗猫
-&lt;img src=&quot;img/siamese.png&quot; width=&quot;500px&quot;&gt;](else-if:$BForange is _max)[橘猫
-&lt;img src=&quot;img/orange.png&quot; width=&quot;500px&quot;&gt;](else-if:$BFgarfield is _max)[加菲猫
-&lt;img src=&quot;img/garfield.png&quot; width=&quot;500px&quot;&gt;] (else-if:$BFmaine is _max)[缅因猫
-&lt;img src=&quot;img/maine.png&quot; width=&quot;500px&quot;&gt;] (else-if: $BFsphinx is _max)[斯芬克斯猫
-&lt;img src=&quot;img/sphinx.png&quot; width=&quot;500px&quot;&gt;] (else-if: $BFchinese is _max)[狸花猫
-&lt;img src=&quot;img/chinese.png&quot; width=&quot;500px&quot;&gt;] (else-if: $BFpersian is _max)[波斯猫
-&lt;img src=&quot;img/persian.png&quot; width=&quot;500px&quot;&gt;] (else-if: $BFbangal is _max)[孟加拉猫
-&lt;img src=&quot;img/bangal.png&quot; width=&quot;500px&quot;&gt;]]</tw-passagedata></tw-storydata>
+&lt;img src=&quot;img/british.png&quot; width=&quot;500px&quot;&gt;
+
+[[【查看特征】]]](else-if: $BFamerican is _max)[美国短毛猫
+&lt;img src=&quot;img/american.png&quot; width=&quot;500px&quot;&gt;
+
+[[【查看特征】]]](else-if: $BFragdoll is _max)[布偶猫
+&lt;img src=&quot;img/ragdoll.png&quot; width=&quot;500px&quot;&gt;
+
+[[【查看特征】]]](else-if: $BFsiamese is _max)[暹罗猫
+&lt;img src=&quot;img/siamese.png&quot; width=&quot;500px&quot;&gt;
+
+[[【查看特征】]]](else-if:$BForange is _max)[橘猫
+&lt;img src=&quot;img/orange.png&quot; width=&quot;500px&quot;&gt;
+
+[[【查看特征】]]](else-if:$BFgarfield is _max)[加菲猫
+&lt;img src=&quot;img/garfield.png&quot; width=&quot;500px&quot;&gt;
+
+[[【查看特征】]]] (else-if:$BFmaine is _max)[缅因猫
+&lt;img src=&quot;img/maine.png&quot; width=&quot;500px&quot;&gt;
+
+[[【查看特征】]]] (else-if: $BFsphinx is _max)[斯芬克斯猫
+&lt;img src=&quot;img/sphinx.png&quot; width=&quot;500px&quot;&gt;
+
+[[【查看特征】]]] (else-if: $BFchinese is _max)[狸花猫
+&lt;img src=&quot;img/chinese.png&quot; width=&quot;500px&quot;&gt;
+
+[[【查看特征】]]] (else-if: $BFpersian is _max)[波斯猫
+&lt;img src=&quot;img/persian.png&quot; width=&quot;500px&quot;&gt;
+
+[[【查看特征】]]] (else-if: $BFbangal is _max)[孟加拉猫
+&lt;img src=&quot;img/bangal.png&quot; width=&quot;500px&quot;&gt;
+
+[[【查看特征】]]]]
+
+</tw-passagedata><tw-passagedata pid="60" name="【查看特征】" tags="" position="650,4550" size="100,100">(set: _max to (max:$BFbritish,$BFamerican,$BFragdoll,$BFsiamese,$BForange,$BFgarfield,$BFmaine,$BFsphinx,$BFchinese,$BFpersian,$BFbangal))
+(if: $BFbritish is _max)[英国短毛猫的特征有：
+1、吃饭不挑食
+2、偏爱吃肉类
+3、吃饭很规律
+4、身体能量低、不活跃
+5、运动偏好：散散步即可
+6、核心气质：沉稳温和，冷静内敛
+7、情绪稳定性：稳定
+8、社交、互动表现：不主动社交
+9、对陌生人的态度：保持礼貌距离，不主动
+10、交友模式：包容度高
+11、对新环境的适应力：强
+12、对陪伴的需求度中，需要在同一个空间中，但不用贴贴
+13、生气时的表现：不理人
+
+你的性格、习惯等，在众多品种的猫当中，与英国短毛猫最相似。
+
+&lt;img src=&quot;img/british.png&quot; width=&quot;500px&quot;&gt;](else-if: $BFamerican is _max)[美国短毛猫的特征有：
+1、吃饭不挑食
+2、偏爱吃肉类
+3、吃饭快
+4、身体能量高、活跃
+5、运动偏好：活动很规律
+6、核心气质：活泼开朗，聪明机敏
+7、情绪稳定性：稳定
+8、社交、互动表现：主动参加社交活动
+9、对陌生人的态度：热情、主动
+10、交友模式：很快拉近关系建立友谊
+11、对新环境的适应力：强
+12、对陪伴的需求度中，需要在同一个空间中，但不用贴贴
+13、生气时的表现：情绪稳定、无明显表现
+
+你的性格、习惯等，在众多品种的猫当中，与美国短毛猫最相似。
+
+&lt;img src=&quot;img/american.png&quot; width=&quot;500px&quot;&gt;](else-if: $BFragdoll is _max)[布偶猫的特征有：
+1、吃饭挑食
+2、偏爱吃鱼、肉类
+3、吃饭慢
+4、身体能量中等，时动时静
+5、运动偏好：轻度运动，避免疲劳
+6、核心气质：温柔粘人，优雅温顺
+7、情绪稳定性：稳定
+8、社交、互动表现：社交中很优雅
+9、对陌生人的态度：友善，警惕性低
+10、交友模式：只与很熟悉的朋友交往
+11、对新环境的适应力：弱
+12、对陪伴的需求度高，需要高频次贴贴
+13、生气时的表现：食欲不振，不理人
+
+你的性格、习惯等，在众多品种的猫当中，与布偶猫最相似。
+
+&lt;img src=&quot;img/ragdoll.png&quot; width=&quot;500px&quot;&gt;](else-if: $BFsiamese is _max)[暹罗猫的特征有：
+1、吃饭略挑食
+2、偏爱吃鱼
+3、身体能量高、活跃
+4、运动偏好：一有时间就运动
+5、核心气质：活泼好动，聪明善解人意
+6、情绪稳定性：中等、情绪丰富
+7、社交、互动表现：主动表达需求
+8、对陌生人的态度：警惕性高
+9、交友模式：竞争性强，喜欢比较
+10、对新环境的适应力：弱
+11、对陪伴的需求度高，需要高频次贴贴
+12、生气时的表现：发脾气或者不理人
+
+你的性格、习惯等，在众多品种的猫当中，与暹罗猫最相似。
+
+&lt;img src=&quot;img/siamese.png&quot; width=&quot;500px&quot;&gt;](else-if:$BForange is _max)[橘猫的特征有：
+1、吃饭从不挑食
+2、偏爱吃高热量食物
+3、爱吃零食
+4、身体能量低、不活跃
+5、运动偏好：散散步即可
+6、核心气质：随和开朗，心大
+7、情绪稳定性：稳定
+8、社交、互动表现：大大咧咧
+9、对陌生人的态度：热情，自来熟
+10、交友模式：包容度高
+11、对新环境的适应力：强
+12、对陪伴的需求度中，需要在同一个空间中，但不用贴贴
+13、生气时的表现：情绪稳定、无明显表现
+
+你的性格、习惯等，在众多品种的猫当中，与橘猫最相似。
+
+&lt;img src=&quot;img/orange.png&quot; width=&quot;500px&quot;&gt;](else-if:$BFgarfield is _max)[加菲猫的特征有：
+1、吃饭挑食
+2、偏爱吃潮湿的食物
+3、吃饭容易弄得到处都是
+4、身体能量低、不活跃
+5、运动偏好：基本不动
+6、核心气质：慵懒随性，小傲娇
+7、情绪稳定性：稳定
+8、社交、互动表现：懒得参加社交活动
+9、对陌生人的态度：保持礼貌距离，不主动
+10、交友模式：孤僻，很少交友
+11、对新环境的适应力：中等
+12、对陪伴的需求度低，非常重视独立空间
+13、生气时的表现：食欲不振
+
+你的性格、习惯等，在众多品种的猫当中，与加菲猫最相似。
+
+&lt;img src=&quot;img/garfield.png&quot; width=&quot;500px&quot;&gt;] (else-if:$BFmaine is _max)[缅因猫的特征有：
+1、吃饭不挑食
+2、偏爱吃肉类
+3、吃饭快
+4、身体能量高、活跃
+5、运动偏好：活动很规律
+6、核心气质：温柔，沉稳
+7、情绪稳定性：稳定
+8、社交、互动表现：容易受外界影响
+9、对陌生人的态度：友善，但保持警惕
+10、交友模式：包容度高
+11、对新环境的适应力：强
+12、对陪伴的需求度中，需要在同一个空间中，但不用贴贴
+13、生气时的表现：情绪稳定、无明显表现
+
+你的性格、习惯等，在众多品种的猫当中，与缅因猫最相似。
+
+&lt;img src=&quot;img/maine.png&quot; width=&quot;500px&quot;&gt;] (else-if: $BFsphinx is _max)[斯芬克斯猫的特征有：
+1、吃饭不挑食
+2、偏爱吃鱼、肉类
+3、身体能量高、活跃
+4、运动偏好：喜欢团体运动
+5、核心气质：聪明机灵，外向
+6、情绪稳定性：稳定
+7、社交、互动表现：喜欢展现自己的魅力
+8、对陌生人的态度：热情、主动
+9、交友模式：竞争性强，喜欢比较
+10、对新环境的适应力：弱
+11、对陪伴的需求度高，需要高频次贴贴
+12、生气时的表现：食欲不振，且容易生病
+
+你的性格、习惯等，在众多品种的猫当中，与斯芬克斯猫最相似。
+
+&lt;img src=&quot;img/sphinx.png&quot; width=&quot;500px&quot;&gt;] (else-if: $BFchinese is _max)[狸花猫的特征有：
+1、吃饭不挑食
+2、什么都吃
+3、吃饭快
+4、身体能量高、活跃
+5、运动偏好：活动很规律
+6、核心气质：聪明警惕，独立有主见
+7、情绪稳定性：稳定
+8、社交、互动表现：不主动社交
+9、对陌生人的态度：警惕性高
+10、交友模式：竞争性强，喜欢比较
+11、对新环境的适应力：强
+12、对陪伴的需求度低，非常重视独立空间
+13、生气时的表现：情绪稳定、无明显表现
+
+你的性格、习惯等，在众多品种的猫当中，与狸花猫最相似。
+
+&lt;img src=&quot;img/chinese.png&quot; width=&quot;500px&quot;&gt;] (else-if: $BFpersian is _max)[波斯猫的特征有：
+1、吃饭挑食
+2、偏爱吃潮湿的食物
+3、吃饭慢
+4、身体能量低、不活跃
+5、运动偏好：基本不动
+6、核心气质：沉稳内敛
+7、情绪稳定性：稳定
+8、社交、互动表现：很少表达自己的需求
+9、对陌生人的态度：冷漠、不主动
+10、交友模式：孤僻，很少交友
+11、对新环境的适应力：弱
+12、对陪伴的需求度中，需要在同一个空间中，但不用贴贴
+13、生气时的表现：食欲不振，掉毛严重
+
+你的性格、习惯等，在众多品种的猫当中，与波斯猫最相似。
+
+&lt;img src=&quot;img/persian.png&quot; width=&quot;500px&quot;&gt;] (else-if: $BFbangal is _max)[孟加拉猫的特征有：
+1、吃饭不挑食
+2、偏爱吃生肉类
+3、吃饭快
+4、身体能量高、活跃
+5、运动偏好：一有时间就运动
+6、核心气质：活泼好动，外向叛逆
+7、情绪稳定性：中等、情绪丰富
+8、社交、互动表现：社交红人
+9、对陌生人的态度：警惕性高
+10、交友模式：竞争性强，喜欢比较
+11、对新环境的适应力：强
+12、对陪伴的需求度中，需要在同一个空间中，但不用贴贴
+13、生气时的表现：发脾气
+
+你的性格、习惯等，在众多品种的猫当中，与孟加拉猫最相似。
+
+&lt;img src=&quot;img/bangal.png&quot; width=&quot;500px&quot;&gt;]</tw-passagedata></tw-storydata>
 <script title="Twine engine code" data-main="harlowe">(function(){"use strict";
 var require,define;!function(){var e={},r={};require=function(i){var n=e[i];return n&&(r[i]=n[1].apply(void 0,n[0].map(require)),e[i]=void 0),r[i]},(define=function(r,i,n){if("function"==typeof r)return r();e[r]=[i,n]}).amd=!0}();/*!
  * https://github.com/paulmillr/es6-shim
